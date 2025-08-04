@@ -8,7 +8,5 @@ int main(){
     cout << ans <<endl; 
     cout << arr.size() <<endl;
     cout << arr.capacity() << endl;
-
-
     return 0;
 }

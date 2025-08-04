@@ -2,10 +2,13 @@
 #include<vector>
 using namespace std;
 
+void func(){
+  func();
+}
+
 int main() {
-  vector<int> v(10);
-  cin >> v[0];
-  cout << v[0] << " ";
+  func();
+  cout << "Hello world" << endl;
 
   return 0;
 }

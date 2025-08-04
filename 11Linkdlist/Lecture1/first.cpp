@@ -14,8 +14,7 @@ class Node {
                 this->data = data;
                 this->next = NULL;
         }
-
-        //TODO: Write a destrcutor to delete a node
+        //TODO Write a destrcutor to delete a node
         ~Node() {
                 //write your code here
                 cout << "Node with value: " << this->data << "deleted" << endl;
@@ -24,7 +23,7 @@ class Node {
 //I want to insert a node right at the head of Linked List
 void insertAtHead(Node* &head, Node* &tail, int data) { //as by reference bcuse original me 
         //check for Empty LL
-        if(head == NULL) {
+        if(head == NULL) { //TODO special Case to handle
                 Node* newNode = new Node(data);
                 head = newNode;
                 tail = newNode;
