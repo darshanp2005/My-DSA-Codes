@@ -1,6 +1,5 @@
 //finding maximum value in a array 
 //for int_min and int_max we need to define LIBRARY limit.h in header file
-
 #include<iostream>
 #include<limits.h>
 using namespace std;

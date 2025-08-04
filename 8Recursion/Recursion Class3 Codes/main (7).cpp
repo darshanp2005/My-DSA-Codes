@@ -13,7 +13,7 @@ bool checkSorted(vector<int> &arr, int& n, int i) {
   if(arr[i+1] <= arr[i])
     return false;
 
-  //baaki recursio sambhal lega
+  //baaki recursion sambhal lega
   bool ans = checkSorted(arr, n, i+1);
   return ans;
 

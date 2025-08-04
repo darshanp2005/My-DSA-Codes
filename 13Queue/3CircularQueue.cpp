@@ -1,4 +1,4 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
 
 class CirQueue{
@@ -17,11 +17,8 @@ class CirQueue{
 
         void push(int data) {
                 //Queue Full
-
                 //single element case - > first element
-
                 //circular nature
-
                 //normal flow
                 //TODO: add one more condition in the QUEUE FULL if block
                 if((front == 0 && rear == size-1)) {

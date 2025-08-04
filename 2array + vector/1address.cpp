@@ -7,7 +7,6 @@ int main(){
     cout << arr <<endl;
     cout << &arr << endl;
     cout << "array created succesfully" << endl;
-
     return 0;
   
 }

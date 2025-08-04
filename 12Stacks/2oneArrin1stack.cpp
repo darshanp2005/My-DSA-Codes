@@ -13,7 +13,7 @@ class Stack{
         this -> size = size; // indicating array size
         top = -1; //as empty ho thats why if we initialize with 0 then also it is filled
     }
-    //function
+    //function3
     void push(int data){
         if(size - top > 1){
             //space available he so top ++ and data ko top me
